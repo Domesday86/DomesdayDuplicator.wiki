@@ -1,18 +1,20 @@
-The DomesdayDuplicator application is a complete graphical user interface for the Domesday Duplicator USB3 capture device.  The application is designed for the Ubuntu 18.04 desktop environment and is GPLv3 open-source.  The application supports one-click LaserDisc RF capture as well as a host of additional features for more advanced capture requirements.
+The DomesdayDuplicator application is a complete graphical user interface for the Domesday Duplicator USB3 capture device.  The application is designed for the Ubuntu distribution and is GPLv3 open-source.  The application supports one-click LaserDisc RF capture as well as a host of additional features for more advanced capture requirements.
 
 ![](assets/user/mainWindow_serial.png)
 
-_The Domesday Duplicator Ubuntu Application_
+_The DomesdayDuplicator Application_
 
 As well as supporting high-speed USB3 communication with the Domesday Duplicator board, the application also provides advanced serial control of the Pioneer LD-V4300D and CLD-V2800 LaserDisc players.  Serial control allows the application to provide fully automatic capture of LaserDiscs either in part or as a whole.
 
+The supported environment for the application is currently Ubuntu 20.04 LTS. The application usually works well on other GNU/Linux distributions, and may work on other operating systems too, but if you are reporting a problem, please try to reproduce it in the supported environment first.
+
 # Installation
 ## Getting the software
-To compile the software you will need Qt5 installed as well as the necessary support packages; it is recommended to use the following command:
+To compile the software on Ubuntu, you will need Qt5 installed as well as the necessary support packages; it is recommended to use the following command:
 
-```sudo apt install git g++ qtbase5-dev qt5-default qt5-qmake libqt5serialport5-dev libusb-1.0```
+```sudo apt install git g++ qtbase5-dev qt5-default qt5-qmake libqt5serialport5-dev libusb-1.0-0-dev```
 
-Note: For later Ubuntu versions such as 20.04 LTS you may need additional libraries such as libusb-1.0-0-dev and libqt5-dev.
+Note: For later Ubuntu versions such as 22.04 you may need libqt5-dev and libgl-dev.
 
 The application source-code is available from the Domesday86 project Github.  It is recommended to install the application under the home directory of your Ubuntu user account.  To get a copy of the application's source code, use the following commands from the Ubuntu terminal window:
 
