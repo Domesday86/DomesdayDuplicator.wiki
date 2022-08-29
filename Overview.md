@@ -9,6 +9,7 @@ Since the resulting sample is still a laserdisc, you need a laserdisc player to 
 The Domesday Duplicator project is completely open-source and open-hardware.  For details of how to obtain the source code and hardware files please see the [software overview page](Software-Guide). The hardware is a USB3 based 10-bit analogue to digital converter that uses an FPGA to control the real-time sampling and USB3 to transfer the captured data in real-time to a PC. 
 
 ![](assets/domesday_duplicator_3_photo.jpg)
+
 _The Domesday Duplicator 3_0_
 
 The hardware/software solution was originally designed to act as a sampling front-end to the ld-decode (software decode of laserdiscs) project [https://github.com/happycube/ld-decode](https://github.com/happycube/ld-decode) and replaces the generic TV capture card to provide high-frequency sampling with 4 times the sample resolution.  Increasing the sample resolution allows better capture of disc overall however, the primary advantage is that the Domesday Duplicator provides better performance for weaker RF signals especially at the start of a laserdisc (where the RF output has lower amplitude) and when the disc is degraded due to age and surface damage. 
@@ -18,11 +19,13 @@ Domesday86 would like to thank Chad Page (the author of the ld-decode project) -
 The following image shows a comparison between RGB capture from a laserdisc player using standard video capture hardware and the output from the Domesday Duplicator RF capture after processing with ld-decode:
 
 ![](assets/overview/rf_rgb_comparison.jpg)
+
 _Image showing a comparison of the same frame captured as RGB and as RF_
 
 The following block-diagram shows the 4 high-level components of the Domesday Duplicator:
 
 ![](assets/overview/duplicator_block_diagram.png)
+
 _Domesday Duplicator block diagram_
 
 These components are described in more detail in the following sections: 
@@ -40,16 +43,19 @@ The reference laserdisc player for the Domesday Duplicator project is the Pionee
 The following diagram shows an RF sample of one side of a PAL laserdisc (103 Gbytes of data) sampled at 35.5 million samples per second (the 'spikes' from the lower part of the sample are optical drop-outs caused by imperfections on the disc surface as well as dust, etc.).  Note how the signal strength increases towards the end (outside) of a laserdisc: 
 
 ![](assets/overview/cav_sample_audacity.jpg)
+
 _PAL CAV Laserdisc RF sample (whole side)_
 
 The following diagram shows a close up of the sampled RF signal: 
 
 ![](assets/overview/cav_sample_audacity_closeup.jpg)
+
 _Close-up of RF sample_
 
 The following diagram shows a close-up of an optical drop-out (these imperfections cause the small black lines in the picture typical of laserdisc playback): 
 
 ![](assets/overview/cav_sample_audacity_dropout.jpg)
+
 _Disc snippet showing drop-out_
 
 #An overview of the laserdisc decoding process

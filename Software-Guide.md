@@ -91,13 +91,15 @@ The Cypress FX3 is programmed using the cyusb\_linux utility included with the C
 11. Power off the FX3 and then power it on again
 
 ![](assets/software/cyusb_linux_screenshot.png)
+
 _cyusb\_linux Screenshot_
 
 ## GPIF II
 ### IO Matrix
 The following diagram shows the IO matrix configuration for the FX3 GPIF implementation: 
 
-![](assets/software/IO_Matrix_view.png) 
+![](assets/software/IO_Matrix_view.png)
+
 _Cypress GPIF I/O Matrix view_
 
 The purpose of the signals are as follows:
@@ -121,7 +123,8 @@ The purpose of the signals are as follows:
 ### State machine
 The following diagram shows the GPIF II state machine design for the FX3 GPIF implementation:
 
-![](assets/software/State_Machine_view.png) 
+![](assets/software/State_Machine_view.png)
+
 _Cypress GPIF State-machine view__
 
 The state machine is designed to use the automatic transfer feature of the FX3 where the incoming data from the FPGA is automatically moved to the USB interface by the GPIF module with minimal interaction with the FX3's ARM processor.  The design uses two GPIF 'threads' to ensure minimum delay between transfers.  The GPIF design is configured with 16Kbyte buffers and data is automatically committed to the USB interface once a buffer is full. 
@@ -195,7 +198,8 @@ Then issue the following command to re-read the USB configuration rules:
 ## Purpose
 The Linux GUI application provides a capture front-end for the user.  The application also provides a high-speed multi-threaded USB implementation that allows extremely high-speed data transfer from the FX3 in real-time.  In addition, a multi-buffer disk IO implementation deals with writing the large amounts of capture data to disk in a timely manner.  The Linux application is also capable of sending vendor-specific USB commands to the Domesday Duplicator in order to control and configure the capture device. 
 
-![](assets/software/domdup_capture_running.png) 
+![](assets/software/domdup_capture_running.png)
+
 _Domesday Duplicator Ubuntu GUI application_
 
 ## Development environment
@@ -219,7 +223,8 @@ The GUI application modules are as follows:
 ## Multi-threaded USB transfer architecture
 The following diagram shows the approximate structure of the multi-threaded architecture used by the GUI application to achieve the required USB and disk bandwidth: 
 
-![](assets/software/Transfer-diagram-1_0.png) 
+![](assets/software/Transfer-diagram-1_0.png)
+
 _Linux GUI transfer architecture_
 
 The USB interface is processed using multiple transfer threads which are 'in flight' at any one time (configurable from the definitions in the bulk-transfer code).  The collection of transfers are called the 'queue'.  This causes minimal latency when reading data from the USB device.  Each thread causes a 'callback' once the transfer is complete.  The callback function stores the thread in the current queue buffer and then re-launches the transfer for the next queue.  Once the last transfer in the queue is complete the queue buffer is stored in the next available disk buffer slot.  The disk buffers are much larger than the queues as, for optimal disk write performance, it is more efficient to write larger blocks of data (rather than many smaller writes).  Once the 'queue limit' of the disk buffer is reached, the buffer is marked as 'ready for writing'.  A separate disk write thread monitors the disk buffers and, when ready, marks the buffer as 'writing' and commits the data to the SSD drive of the host PC. 
