@@ -3,7 +3,7 @@
 ## General
 - [Overview](Overview)
 - [User Guide](User-Guide)
-- [LaserDisc player description](Laserdisc_player)
+- [LaserDisc player description](Laserdisc-Player)
 
 ## Development
 - [Hardware Guide](Hardware-Guide)
