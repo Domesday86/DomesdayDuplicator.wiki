@@ -6,9 +6,10 @@ The Domesday Duplicator captures the raw RF signal from a laserdisc player’s l
 
 Since the resulting sample is still a laserdisc, you need a laserdisc player to play it. Therefore, the next stage of development is to produce an emulated laserdisc player in software that will play the ‘disc’ and output the resulting sound, video and data (data being a complex mix of Acorn VFS partitions, frame data, VBI, teletext, etc.).  Of course, the better the emulator, the better the resulting video and sound – and it’s fairly easy to see how a fully digital emulated player could out-perform a 30 year old analogue VP415 (and the ‘samples’ won’t wear out or degrade like physical discs). 
 
-The Domesday Duplicator project is completely open-source and open-hardware.  For details of how to obtain the source code and hardware files please see the [software overview page](https://www.domesday86.com/?page_id=1070). The hardware is a USB3 based 10-bit analogue to digital converter that uses an FPGA to control the real-time sampling and USB3 to transfer the captured data in real-time to a PC. 
+The Domesday Duplicator project is completely open-source and open-hardware.  For details of how to obtain the source code and hardware files please see the [software overview page](Software-Guide). The hardware is a USB3 based 10-bit analogue to digital converter that uses an FPGA to control the real-time sampling and USB3 to transfer the captured data in real-time to a PC. 
 
-\[caption id="attachment_2298" align="alignnone" width="800"\][![](https://www.domesday86.com/wp-content/uploads/2018/06/The-Domesday-Duplicator-3_0.jpg)](https://www.domesday86.com/wp-content/uploads/2018/06/The-Domesday-Duplicator-3_0.jpg) The Domesday Duplicator 3_0\[/caption\] 
+![](assets/domesday_duplicator_3_photo.jpg)
+_The Domesday Duplicator 3_0_
 
 The hardware/software solution was originally designed to act as a sampling front-end to the ld-decode (software decode of laserdiscs) project [https://github.com/happycube/ld-decode](https://github.com/happycube/ld-decode) and replaces the generic TV capture card to provide high-frequency sampling with 4 times the sample resolution.  Increasing the sample resolution allows better capture of disc overall however, the primary advantage is that the Domesday Duplicator provides better performance for weaker RF signals especially at the start of a laserdisc (where the RF output has lower amplitude) and when the disc is degraded due to age and surface damage. 
 
@@ -16,31 +17,46 @@ Domesday86 would like to thank Chad Page (the author of the ld-decode project) -
 
 The following image shows a comparison between RGB capture from a laserdisc player using standard video capture hardware and the output from the Domesday Duplicator RF capture after processing with ld-decode:
 
- \[caption id="attachment_1022" align="alignnone" width="800"\][![](https://www.domesday86.com/wp-content/uploads/2017/11/DomDup_comparison.jpg)](https://www.domesday86.com/wp-content/uploads/2017/11/DomDup_comparison.jpg) Image showing a comparison of the same frame captured as RGB and as RF\[/caption\] 
+![](assets/overview/rf_rgb_comparison.jpg)
+_Image showing a comparison of the same frame captured as RGB and as RF_
 
-The following block-diagram shows the 4 high-level components of the Domesday Duplicator: \[caption id="attachment_982" align="alignnone" width="600"\][![](https://www.domesday86.com/wp-content/uploads/2017/11/Block-diagram-1_0.png)](https://www.domesday86.com/wp-content/uploads/2017/11/Block-diagram-1_0.png) Domesday Duplicator block diagram\[/caption\] 
+The following block-diagram shows the 4 high-level components of the Domesday Duplicator:
 
-These components are described in more detail in the following sections: [Domesday Duplicator User Guide](https://www.domesday86.com/?page_id=1312) [Domesday Duplicator Hardware Guide](https://www.domesday86.com/?page_id=2233) [Domesday Duplicator Software Guide](https://www.domesday86.com/?page_id=1070) 
+![](assets/overview/duplicator_block_diagram.png)
+_Domesday Duplicator block diagram_
 
-The reference laserdisc player for the Domesday Duplicator project is the Pioneer LD-V4300D (**note**: this is the **reference player **(for development and testing) used by the project - the Domesday Duplicator works with any LaserDisc player that has an available service manual).  Information about the reference player is available from the following section:
+These components are described in more detail in the following sections: 
+
+[Domesday Duplicator User Guide](User-Guide) 
+
+[Domesday Duplicator Hardware Guide](Hardware-Guide) 
+
+[Domesday Duplicator Software Guide](Software-Guide) 
+
+The reference laserdisc player for the Domesday Duplicator project is the Pioneer LD-V4300D (**note**: this is the **reference player** (for development and testing) used by the project - the Domesday Duplicator works with any LaserDisc player that has an available service manual).  Information about the reference player is available from the following link:
 
 [Pioneer LD-V4300D Overview](https://www.domesday86.com/?page_id=1176) 
 
-The following diagram shows an RF sample of one side of a PAL laserdisc (103Gbytes of data) sampled at 35.5 million samples per second (the 'spikes' from the lower part of the sample are optical drop-outs caused by imperfections on the disc surface as well as dust, etc.).  Note how the signal strength increases towards the end (outside) of a laserdisc: 
+The following diagram shows an RF sample of one side of a PAL laserdisc (103 Gbytes of data) sampled at 35.5 million samples per second (the 'spikes' from the lower part of the sample are optical drop-outs caused by imperfections on the disc surface as well as dust, etc.).  Note how the signal strength increases towards the end (outside) of a laserdisc: 
 
-\[caption id="attachment_1944" align="alignnone" width="800"\][![](https://www.domesday86.com/wp-content/uploads/2018/04/Whole-disc-in-audition.jpg)](https://www.domesday86.com/wp-content/uploads/2018/04/Whole-disc-in-audition.jpg) PAL CAV Laserdisc RF sample (whole side)\[/caption\] The following diagram shows a close up of the sampled RF signal: \[caption id="attachment_1945" align="alignnone" width="800"\][![](https://www.domesday86.com/wp-content/uploads/2018/04/Disc-snippet-2.jpg)](https://www.domesday86.com/wp-content/uploads/2018/04/Disc-snippet-2.jpg) Close-up of RF sample\[/caption\] 
+![](assets/overview/cav_sample_audacity.jpg)
+_PAL CAV Laserdisc RF sample (whole side)_
+
+The following diagram shows a close up of the sampled RF signal: 
+
+![](assets/overview/cav_sample_audacity_closeup.jpg)
+_Close-up of RF sample_
 
 The following diagram shows a close-up of an optical drop-out (these imperfections cause the small black lines in the picture typical of laserdisc playback): 
 
-\[caption id="attachment_1946" align="alignnone" width="800"\][![](https://www.domesday86.com/wp-content/uploads/2018/04/Disc-snippet-showing-dropout.jpg)](https://www.domesday86.com/wp-content/uploads/2018/04/Disc-snippet-showing-dropout.jpg) Disc snippet showing drop-out\[/caption\]
+![](assets/overview/cav_sample_audacity_dropout.jpg)
+_Disc snippet showing drop-out_
 
-An overview of the laserdisc decoding process
-=============================================
+#An overview of the laserdisc decoding process
 
-The Domesday Duplicator is a high-speed DAQ for capturing the RF output from a laserdisc player.  In order to use the RF capture it is necessary 'decode' the captured RF sample into video, audio and data.  Understanding what's involved in the decoding process requires a basic knowledge of the design of a laserdisc player. For more information please see the following guide: [Laserdisc decoding guide](https://www.domesday86.com/?page_id=1379)
+The Domesday Duplicator is a high-speed DAQ for capturing the RF output from a laserdisc player.  In order to use the RF capture it is necessary 'decode' the captured RF sample into video, audio and data.  Understanding what's involved in the decoding process requires a basic knowledge of the design of a laserdisc player.
 
-FAQ
-===
+#FAQ
 
 Q: Why not just copy the laserdisc digitally like a DVD/CD-ROM?
 
@@ -85,4 +101,3 @@ A: Hit the donate button on the page (above-right) and help us fund the necessar
 Q: Do I have to have a Pioneer LD-V4300D for the Domesday Duplicator to work? 
 
 A: No.  The Duplicator will work with any player that has an available service manual (the service manual is required so the player can be calibrated and the RF test point accessed).
-
