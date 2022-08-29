@@ -88,6 +88,13 @@ If you wish to use the automatic capture feature a serial connection between the
 
 Note that this permission does not become active until the user account has logged out and logged back in again.
 
+## Real-time scheduling
+The DomesdayDuplicator application will automatically make use of real-time scheduling, if it is available on your system. When capturing data over USB, the application sets the capture thread to have real-time priority, so the operating system will run it before other threads that are trying to use the CPU -- this makes it less likely that capture will fail because the application could not service USB transfers quickly enough.
+
+Similarly, the application tries to lock its capture buffers into RAM -- this stops the operating system from paging them out to disk when memory is required for other programs or disk cache.
+
+Real-time scheduling and memory locking are commonly used by audio and video applications, so most distributions either enable them by default or have an easy way to do so. See [JACK: How do I configure real-time scheduling?](https://jackaudio.org/faq/linux_rt_config.html) for a detailed guide.
+
 ## Configuring the application
 The first time you use the Domesday Duplicator application, it is important to ensure that your configuration is correct.  To configure the application simply select 'Edit' from the menu bar and click on 'Preferences'.  You will see the following window:
 
