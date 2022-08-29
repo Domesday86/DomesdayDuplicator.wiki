@@ -75,7 +75,23 @@ The resistor values for R406 to R409 are selected due to the gain setting rule t
 
 Once the maximum and minimum allowed values are established (by one resistor and all four resistors together), the other 13 configurations are formed by the other possible switch settings.  To represent the various configurations it is useful to consider the 4 available switches as binary forming the numbers 0 to 15 (note: 0 is not a valid configuration as all resistors are disconnected, leaving 1-15 for use).  The following table shows the configuration number, the switch position and the linear gain for each possible configuration (in order of increasing gain):
 
-**Missing Table**
+|**Configuration**|**Switches**|**Gain**|
+|-----------------|------------|--------:|
+|               15|1111|2.02|
+|                7|0111|2.17|
+|               11|1011|2.27|
+|               13|1101|2.45|
+|                3|0011|2.54|
+|               14|1110|2.59|
+|                5|0101|2.79|
+|                6|0110|3.02|
+|                9|1001|3.04|
+|               10|1010|3.34|
+|                1|0001|3.8|
+|               12|1100|4|
+|                2|0010|4.4|
+|                4|0100|6|
+|                8|1000|8.5|
 
 The gain values in the table above are calculated by the parallel resistance of the connected resistors (according to the DIP switch position) as the A value and the fixed 200R resistor (R405) as the B value.
 
@@ -173,7 +189,39 @@ Most of the required signal routing is provided on the top-copper board layer to
 # Bill of materials (BoM)
 The Domesday Duplicator revision 3\_0 PCB uses the following components (in order of suggested assembly sequence):
 
-**Missing Table**
+|**Ref**|**Qnty**|**Value**|**Footprint**|**Vendor**|**Article** **number**|
+|:----|:----|:----|:----|:----|:----|
+|U301|1|ADS825E|SSOP-28 5.3x10.2mm Pitch 0.65mm|RS Components|662-0082|
+|U302, U303|2|74LVTH541_PWR|TSSOP-20 4.4x6.5mm Pitch 0.65mm|RS Components|662-9187|
+|U401|1|OPA690|SOIC-8 3.9x4.9mm Pitch 1.27mm|RS Components|620-0082|
+|U501|1|LM1117-3.3|SOT-223-3|Distrelec|300-19-198|
+|SW401|1|Gain Select DIP|Switch DIPx4 W7.62mm|Distrelec|300-90-640|
+|C501, C503|2|10uF TANT|B_EIA-3528-21|Distrelec|300-47-865|
+|C305, C307, C301, C303, C313, C314, C316, C317, C318, C309, C311, C401, C402, C408, C502, C504|16|100nF|0805|Distrelec|300-65-839|
+|C302, C304, C308, C310, C315, C319, C312, C306, C409|9|2.2uF Tant|A_EIA-3216-18|RS Components|648-0660|
+|C404|1|33pF|0805|RS Components|264-4264|
+|C406|1|100pF|0805|RS Components|264-4292|
+|C407|1|270pF|0805|RS Components|723-6262|
+|C403|1|330pF|0805|RS Components|723-6271|
+|C405|1|470pF|0805|RS Components|723-6290|
+|R410, R411|2|47R|0805|Distrelec|300-56-808|
+|R401|1|56R|0805|Distrelec|300-56-823|
+|R404|1|100R|0805|Distrelec|300-56-716|
+|R405|1|200R|0805|Distrelec|300-56-755|
+|R409|1|560R|0805|Distrelec|300-56-819|
+|R408|1|680R|0805|Distrelec|300-56-829|
+|R301, R402, R403, R407|4|1K|0805|Distrelec|300-56-717|
+|R302|1|1K2|0805|Distrelec|300-56-729|
+|R406|1|1K5|0805|Distrelec|300-56-740|
+|L401|1|680nH|0805|RS Components|775-4726|
+|L402|1|560nH|0805|RS Components|786-7087|
+|L501|1|100uH|Bourns SRN8040 Series SMD|RS Components|743-5197|
+|J101|1|DE0-Nano_GPIO1|Pin Header Straight 2×20 Pitch 2.54mm (female)|Distrelec|300-24-958|
+|J102|1|DE0-Nano_GPIO0|Pin Header Straight 2×20 Pitch 2.54mm (female)|Distrelec|300-24-958|
+|J201|1|GPIFII_J7|Pin Header Straight 2×20 Pitch 2.54mm|Distrelec|143-70-334|
+|J202|1|GPIFII_J6|Pin Header Straight 2×20 Pitch 2.54mm|Distrelec|143-70-334|
+|J401|1|BNC_Rosenberger|BNC Socket – Rosenberger 51K204-400A5|Distrelec|146-44-967|
+
 
 # PCB Assembly
 ## Step 1
