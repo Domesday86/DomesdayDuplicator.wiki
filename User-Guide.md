@@ -51,6 +51,24 @@ make all
 sudo make install
 ```
 
+## Building the software with CMake
+The DomesdayDuplicator application and tools can also be built using CMake, using either Qt 5 or Qt 6. To build on Ubuntu 22.04 using Qt 6, you should first install the dependencies:
+
+```
+sudo apt install --no-install-recommends cmake libgl-dev qt6-base-dev libqt6serialport6-dev libusb-1.0-0-dev
+```
+
+The application and tools can then be configured and built like this:
+
+```
+cd ~/github/DomesdayDuplicator/Linux-Application
+cmake .
+make -j8
+sudo make install
+```
+
+By default CMake will install into `/usr/local`. To install into `/some/dir` instead, add `-DCMAKE_INSTALL_PREFIX=/some/dir` to the `cmake` command.
+
 ## USB device permissions
 In order for the GUI application to connect to the Domesday Duplicator USB device it is necessary to provide permissions for user-level access. For this you need to create a file called 40-domesdayduplicator.rules in the /etc/udev/rules.d directory (requires root permissions). The contents of the file should be as follows:
 
