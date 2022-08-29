@@ -62,7 +62,7 @@ The application and tools can then be configured and built like this:
 
 ```
 cd ~/github/DomesdayDuplicator/Linux-Application
-cmake .
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
 make -j8
 sudo make install
 ```
