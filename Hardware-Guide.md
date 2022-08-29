@@ -222,7 +222,6 @@ The Domesday Duplicator revision 3\_0 PCB uses the following components (in orde
 |J202|1|GPIFII_J6|Pin Header Straight 2×20 Pitch 2.54mm|Distrelec|143-70-334|
 |J401|1|BNC_Rosenberger|BNC Socket – Rosenberger 51K204-400A5|Distrelec|146-44-967|
 
-
 # PCB Assembly
 ## Step 1
 Mount the active components and the DIP switch on the top-side of the board (U301, U302, U303, U401, U501 and SW401). Note the orientation of the integrated circuits and DIP switch; pin 1 is highlighted with a red dot: 
@@ -288,6 +287,6 @@ Note that the input is not video, therefore 75 Ohm video cables should not be us
 # DC offset
 Due to the design of the duplicator a DC-offset must be applied to the incoming RF signal before the op-amp stage of the RF front-end.  This is necessary as the op-amp operates in a range of 0V-5V requiring the offset to be as close to 2.5Vs as possible (in order to provide the maximum range and sensitivity of the ADC).  The ADC also requires the same DC offset on the not IN pin when acting in a single-ended configuration.  This set-up provides efficient use of external components however, since the DC offset is generated separately for the op-amp and ADC there is slight variance in the offset that can cause the sampled signal to be slightly shifted (due to the accuracy of the resistors used).  To compensate for the majority of the DC offset variance the revision 3\_0 board contains two additional resistors (R301 and R302) that provide the reference offset to the ADC.  These resistors must be matched with the DC offset of the op-amp output – therefore an asymmetrical voltage divider is used (i.e. the values of R301 and R302 are not the same).  The level of variance in the DC offset will vary slightly from board-to-board (due to the 1% tolerance of the resistors).  The following data shows a typical variance of a board:
 
-*   Voltage at ADC IN pin: 2.480V
-*   Voltage at ADC !IN pin: 2.509V
-*   Total variance: -0.029V (-29mV)
+* Voltage at ADC IN pin: 2.480V
+* Voltage at ADC !IN pin: 2.509V
+* Total variance: -0.029V (-29mV)
