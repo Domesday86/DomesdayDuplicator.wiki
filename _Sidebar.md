@@ -4,6 +4,7 @@
 - [Overview](Overview)
 - [User Guide](User-Guide)
 - [LaserDisc player description](Laserdisc-Player)
+- [Why not just use video capture?](Digital-Media-Preservation)
 
 ## Development
 - [Hardware Guide](Hardware-Guide)
