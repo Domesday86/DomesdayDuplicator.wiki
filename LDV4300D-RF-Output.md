@@ -16,7 +16,7 @@ You will need the following items:
 
 ![](assets/LDV4300D-RF-Output/LDVP-Add-RF-8.jpg) 
 
-Some of the required items\[/caption\]
+_Some of the required items_
 
 # Removing the back panel from the LD-V4300D
 The screws marked with red dots in the following picture are all the same size, remove them all: 
