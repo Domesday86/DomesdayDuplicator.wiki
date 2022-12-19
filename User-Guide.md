@@ -10,11 +10,9 @@ The supported environment for the application is currently Ubuntu 20.04 LTS. The
 
 # Installation
 ## Getting the software
-To compile the software on Ubuntu, you will need Qt5 installed as well as the necessary support packages; it is recommended to use the following command:
+To compile the software on Ubuntu 22.04, you will need to run the following command to install the required dependencies:
 
-```sudo apt install git g++ qtbase5-dev qt5-default qt5-qmake libqt5serialport5-dev libusb-1.0-0-dev```
-
-Note: For later Ubuntu versions such as 22.04 you may need libqt5-dev and libgl-dev.
+```sudo apt install --no-install-recommends git cmake libgl-dev qt6-base-dev libqt6serialport6-dev libusb-1.0-0-dev qt6-multimedia-dev build-essential```
 
 The application source-code is available from the Domesday86 project Github.  It is recommended to install the application under the home directory of your Ubuntu user account.  To get a copy of the application's source code, use the following commands from the Ubuntu terminal window:
 
@@ -27,9 +25,9 @@ git clone https://github.com/simoninns/DomesdayDuplicator
 Once the software is downloaded, simply issue the following commands to compile the application:
 
 ```
-cd ~/github/DomesdayDuplicator/Linux-Application/DomesdayDuplicator
-qmake
-make all
+cd ~/github/DomesdayDuplicator/Linux-Application
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
+make -j8
 sudo make install
 ```
 
@@ -37,37 +35,21 @@ This will allow you to run the application using the following command:
 
 ```~/github/DomesdayDuplicator/Linux-Application/DomesdayDuplicator/DomesdayDuplicator &```
 
+By default CMake will install into `/usr/local`. To install into `/some/dir` instead, add `-DCMAKE_INSTALL_PREFIX=/some/dir` to the `cmake` command.
+
 In addition, it is recommended to also compile and install the two utility applications dddconv and dddutil:
 
 ```
 cd ~/github/DomesdayDuplicator/Linux-Application/dddconv
-qmake
-make
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
+make -j8
 sudo make install
 
 cd ~/github/DomesdayDuplicator/Linux-Application/dddutil
-qmake
-make all
-sudo make install
-```
-
-## Building the software with CMake
-The DomesdayDuplicator application and tools can also be built using CMake, using either Qt 5 or Qt 6. To build on Ubuntu 22.04 using Qt 6, you should first install the dependencies:
-
-```
-sudo apt install --no-install-recommends cmake libgl-dev qt6-base-dev libqt6serialport6-dev libusb-1.0-0-dev
-```
-
-The application and tools can then be configured and built like this:
-
-```
-cd ~/github/DomesdayDuplicator/Linux-Application
 cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
 make -j8
 sudo make install
 ```
-
-By default CMake will install into `/usr/local`. To install into `/some/dir` instead, add `-DCMAKE_INSTALL_PREFIX=/some/dir` to the `cmake` command.
 
 ## USB device permissions
 In order for the GUI application to connect to the Domesday Duplicator USB device it is necessary to provide permissions for user-level access. For this you need to create a file called 40-domesdayduplicator.rules in the /etc/udev/rules.d directory (requires root permissions). The contents of the file should be as follows:
