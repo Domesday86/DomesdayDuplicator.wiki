@@ -82,7 +82,13 @@ The FX3 firmware is developed in the Cypress EZ USB Design Suite for Linux and c
 Instructions for building the FX3 firmware image are include in the github repository along with the source code for the FX3.
 
 ## Programming the FX3
-The Cypress FX3 is programmed using the cyusb\_linux utility included with the Cypress Linux SDK (note: if you have trouble compiling the programming GUI when running the install.sh from Cypress, [please see this forum post](https://community.cypress.com/thread/32219?start=0&tstart=0)).  To program the device please see the following steps:
+The Cypress FX3 is programmed using the cyusb\_linux utility included with the Cypress Linux SDK (note: if you have trouble compiling the programming GUI when running the install.sh from Cypress, [please see this forum post](https://community.cypress.com/thread/32219?start=0&tstart=0)).
+
+Note: The following repo contains an Ubuntu-ready version of the FX3 programming utility and may be a useful shortcut:
+
+[CyUSB Suite for Linux](https://github.com/Ho-Ro/cyusb_linux)
+
+To program the device please see the following steps:
 
 1. Close/short jumper J4 (PMODE) on the FX3 Superspeed board
 2. Power off the FX3 and then power it on again
