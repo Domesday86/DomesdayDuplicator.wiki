@@ -37,20 +37,6 @@ This will allow you to run the application using the following command:
 
 By default CMake will install into `/usr/local`. To install into `/some/dir` instead, add `-DCMAKE_INSTALL_PREFIX=/some/dir` to the `cmake` command.
 
-In addition, it is recommended to also compile and install the two utility applications dddconv and dddutil:
-
-```
-cd ~/github/DomesdayDuplicator/Linux-Application/dddconv
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
-make -j8
-sudo make install
-
-cd ~/github/DomesdayDuplicator/Linux-Application/dddutil
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
-make -j8
-sudo make install
-```
-
 ## USB device permissions
 In order for the GUI application to connect to the Domesday Duplicator USB device it is necessary to provide permissions for user-level access. For this you need to create a file called 40-domesdayduplicator.rules in the /etc/udev/rules.d directory (requires root permissions). The contents of the file should be as follows:
 
