@@ -36,14 +36,14 @@ The replacement capacitors are all Panasonic long-life capacitors (2000h @ 105C)
 
 | Quantity | Components | Value | RS | Digikey | Manufacturer |
 | --- | --- | --- | --- | --- | --- |
-| 1x | C2 | 4700uF | 744-2054 | P15136-ND | EEUHD1E472 |
-| 1x | C30 | 3.3uF | 365-4571 | P19451-ND | ECA2DHG3R3 |
-| 3x | C4, C6, C8 | 220uF | 315-0552 | P10271-ND | EEUFC1E221 |
-| 2x | C10, C13 | 47uF | 526-1531 | P12923-ND | EEUFM1E470 |
-| 2x | C1, C16 | 6800uF | 744-2066 | P15138-ND | EEUHD1E682 |
-| 1x | C18 | 330uF | 526-0998 | P12918-ND | EEUFM0J331 |
-| 2x | C11, C20 | 10000uF | 744-2029 | P15100-ND | EEUHD1C103 |
-| 4x | C14, C15, C19, C21 | 100uF | 526-1430 | P12924-ND | EEUFM1E101 |
+| 1x | C2 | 4700uF 25V | 744-2054 | P15136-ND | EEUHD1E472 |
+| 1x | C30 | 3.3uF 200V | 365-4571 | P19451-ND | ECA2DHG3R3 |
+| 3x | C4, C6, C8 | 220uF 25V | 315-0552 | P10271-ND | EEUFC1E221 |
+| 2x | C10, C13 | 47uF 25V | 526-1531 | P12923-ND | EEUFM1E470 |
+| 2x | C1, C16 | 6800uF 25V | 744-2066 | P15138-ND | EEUHD1E682 |
+| 1x | C18 | 330uF 6.3V | 526-0998 | P12918-ND | EEUFM0J331 |
+| 2x | C11, C20 | 10000uF 16V | 744-2029 | P15100-ND | EEUHD1C103 |
+| 4x | C14, C15, C19, C21 | 100uF 25V | 526-1430 | P12924-ND | EEUFM1E101 |
 
 # Removing the power supply module
 To remove the power supply module first move the transformer out of the way (this makes it easier to remove the connector between the transformer and the power supply module). To remove the transformer, remove the four screws shown in the following picture:
