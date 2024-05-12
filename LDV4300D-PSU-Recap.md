@@ -12,34 +12,38 @@ Always ensure that the player is completely disconnected before attempting servi
 # Original Capacitors
 The original capacitors are a mixture of general purpose capacitors and long-life capacitors (both 2000h @ 85C and 2000h at 105C). The general purpose capacitors are 1000h @ 85C. There are no low-ESR or other specialised capacitors. The capacitor values are as follows (measurements are lead-spacing/diameter):
 
-* C1 - 6800uF 25V, 8mm/18mm  
-* C2 - 4700uF 25V, 8mm/18mm  
-* C4 - 220uF 25V, 4mm/8mm  
-* C6 - 220uF 25V, 4mm/8mm  
-* C8 - 220uF 25V, 4mm/8mm  
-* C10 - 47uF 25V, 2.5mm/5mm  
-* C11 - 10000uF, 16V, 8mm/18mm  
-* C13 - 47uF 10V, 2.5mm/5mm  
-* C14 - 100uF 10V, 2.5mm/5mm  
-* C15 - 100uF 10V, 2.5mm/5mm  
-* C16 - 6800uF 16V, 8mm/16mm  
-* C18 - 330uF 6V3, 2.5mm/6mm  
-* C19 - 100uF 10V, 2.5mm/5mm  
-* C20 - 10000uF, 16V, 8mm/18mm  
-* C21 - 100uF 10V, 2.5mm/5mm  
-* C30 - 3.3uF 50V, 2.5mm/5mm
+| Component | Value | Spacing/Diameter |
+| --- | --- | --- |
+| C1 | 6800uF 25V | 8mm/18mm |
+| C2 | 4700uF 25V | 8mm/18mm |
+| C4 | 220uF 25V | 4mm/8mm |
+| C6 | 220uF 25V | 4mm/8mm |
+| C8 | 220uF 25V | 4mm/8mm |
+| C10 | 47uF 25V | 2.5mm/5mm |
+| C11 | 10000uF 16V | 8mm/18mm |
+| C13 | 47uF 10V | 2.5mm/5mm |
+| C14 | 100uF 10V | 2.5mm/5mm |
+| C15 | 100uF 10V | 2.5mm/5mm |
+| C16 | 6800uF 16V | 8mm/16mm |
+| C18 | 330uF 6V3 | 2.5mm/6mm |
+| C19 | 100uF 10V | 2.5mm/5mm |
+| C20 | 10000uF 16V | 8mm/18mm |
+| C21 | 100uF 10V | 2.5mm/5mm |
+| C30 | 3.3uF 50V | 2.5mm/5mm |
 
 # Replacement Capacitors
 The replacement capacitors are all Panasonic long-life capacitors (2000h @ 105C). All capacitors are replaced with either the same or greater voltage ratings as appropriate (this is to lower the number of different capacitors required). The required capacitors are given in the following list (which includes the article number from RS Components and Digikey as well as the manufacturer's part number (which can be used to order the parts from other suppliers):
 
-* (1x) C2 – 4700uF, RS: 744-2054, DK: P15136-ND, Manu: EEUHD1E472  
-* (1x) C30 – 3.3uF, RS: 365-4571, DK: P19451-ND, Manu: ECA2DHG3R3  
-* (3x) C4, C6, C8 – 220uF, RS: 315-0552, DK: P10271-ND, Manu: EEUFC1E221  
-* (2x) C10, C13 – 47uF, RS: 526-1531, DK: P12923-ND, Manu: EEUFM1E470  
-* (2x) C1, C16 – 6800uF, RS: 744-2066, DK: P15138-ND, Manu: EEUHD1E682  
-* (1x) C18 – 330uF, RS: 526-0998, DK: P12918-ND, Manu: EEUFM0J331  
-* (2x) C11, C20 – 10000uF, RS: 744-2029, DK: P15100-ND, Manu: EEUHD1C103  
-* (4x) C14, C15, C19, C21 – 100uF, RS: 526-1430, DK: P12924-ND, Manu: EEUFM1E101
+| Quantity | Components | Value | RS | Digikey | Manufacturer |
+| --- | --- | --- | --- | --- | --- |
+| 1x | C2 | 4700uF | 744-2054 | P15136-ND | EEUHD1E472 |
+| 1x | C30 | 3.3uF | 365-4571 | P19451-ND | ECA2DHG3R3 |
+| 3x | C4, C6, C8 | 220uF | 315-0552 | P10271-ND | EEUFC1E221 |
+| 2x | C10, C13 | 47uF | 526-1531 | P12923-ND | EEUFM1E470 |
+| 2x | C1, C16 | 6800uF | 744-2066 | P15138-ND | EEUHD1E682 |
+| 1x | C18 | 330uF | 526-0998 | P12918-ND | EEUFM0J331 |
+| 2x | C11, C20 | 10000uF | 744-2029 | P15100-ND | EEUHD1C103 |
+| 4x | C14, C15, C19, C21 | 100uF | 526-1430 | P12924-ND | EEUFM1E101 |
 
 # Removing the power supply module
 To remove the power supply module first move the transformer out of the way (this makes it easier to remove the connector between the transformer and the power supply module). To remove the transformer, remove the four screws shown in the following picture:
