@@ -7,19 +7,24 @@
 - [LaserDisc player description](Laserdisc-Player)
 - [Why not just use video capture?](Digital-Media-Preservation)
 
+## Order & Build 
+
+- [How to Order](How-To-Order)
+- [How to Firmware Flash (Windows)](How-To-Flash-Firmware)
+
+## The Decode Family
+
+- [LD-Decode - LaserDisc Decoding](https://github.com/happycube/ld-decode)
+- [VHS-Decode - VideoTape Decoding](https://github.com/oyvindln/vhs-decode)
+- [HiFi-Decode - HiFi FM Audio Decoding](https://github.com/oyvindln/vhs-decode/wiki/hifi-decode)
+- [CVBS-Decode - Composite Decoding](https://github.com/oyvindln/vhs-decode/wiki/CVBS-Composite-Decode)
+- [MUSE-Decode - HD Analog HDVS/Hi-Vison/MUSE](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
+- [CD Decoding](https://github.com/happycube/cd-decode)
+
 ## Development
 
 - [Hardware Guide](Hardware-Guide)
 - [Software Guide](Software-Guide)
-
-## The Decode Family
-
-- [LaserDisc Decode](https://github.com/happycube/ld-decode)
-- [Videotape Decode](https://github.com/oyvindln/vhs-decode/wiki/)
-- [Composite Decode](https://github.com/oyvindln/vhs-decode/wiki/CVBS-Composite-Decode)
-- [HiFi Decode](https://github.com/oyvindln/vhs-decode/wiki/hifi-decode)
-- [MUSE Decode](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
-- [CD Decode](https://github.com/happycube/cd-decode)
 
 ## Pioneer LD-V4300D
 
