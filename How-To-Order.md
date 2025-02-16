@@ -140,6 +140,9 @@ Ensure the correct orientation of PCBS and push them together after flashing.
 # 3D Printable Case
 
 
+<img src="assets/images/DdD_Shielded_Case_Sony_ILCE-6000_2024.11.15_08.50.34.jpg" width="600" height="">
+
+
 The DdD is not immune from stray RF and EMI, a shielded case is ideal to prevent this.
 
 M3 Nuts / Bolts and a screwdriver bit or Allen key are required, along with copper tape for shield lining.

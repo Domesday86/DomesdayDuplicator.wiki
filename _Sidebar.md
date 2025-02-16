@@ -39,5 +39,5 @@
 ## Support
 
 - [Submitting a bug report](Submitting-a-bug-report)
-- [IRC and Discord channels](IRC-channel)
+- [Community](Community)
 - [Donations](Donations)
