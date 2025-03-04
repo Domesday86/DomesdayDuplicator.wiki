@@ -1,14 +1,21 @@
-The Domesday Duplicator is intended to allow high-quality back-ups of the analogue information contained on the laserdiscs by bypassing most of the 30-year-old electronics in the players.  Direct RF sampling also allows all information on the LaserDiscs to be stored (unlike conventional RGB sampling of the video output).  Since AIV LaserDiscs are a combination of video, pictures, sound and data (as well as numerous VBI streams), direct RF sampling is the preferred method of preservation.
+# Domesday Duplicator (DdD) Wiki
+
+
+The Domesday Duplicator was purpose built to allow high-quality back-ups of the analogue information contained on the LaserDiscs by bypassing most of the 40-year-old electronics in the players.  
+
+This leverages the simplistic method of direct FM RF capture (FM RF Archival) allowing all original signals information on the LaserDiscs or any single FM RF channel media format (such as Video8/Hi8 or Betamax NTSC) to be stored (unlike conventional RGB sampling of the video output).  
+
+Since AIV LaserDiscs are a combination of video, pictures, sound and data (as well as numerous VBI streams), direct RF sampling is the preferred method of preservation, as it is for most analog media formats in the signal domain such as videotape.
 
 The Domesday Duplicator is a USB3-based DAQ capable of 40 million samples per second acquisition of analogue RF data.
 
 ![](assets/domesday_duplicator_3_photo.jpg)
 
-_The DomesdayDuplicator 3\_0_
+>The Domesday Duplicator (DdD) Rev 3.0
 
-The hardware is a USB3 based 10-bit analogue to digital converter designed to allow the backup of Domesday AIV LaserDiscs (as well as generic LaserDiscs) through the direct sampling of the RF data from the optical head (laser) of a LaserDisc player.
+The hardware is a USB 3.0 based 10-bit analogue to digital converter designed to allow the backup of Domesday AIV LaserDiscs (as well as generic LaserDiscs) through the direct sampling of the RF data from the optical head (laser) of a LaserDisc player.
 
-The hardware/software solution is designed to act as a sampling front-end to the ld-decode (software decode of LaserDiscs) project https://github.com/happycube/ld-decode and replaces the generic TV capture card to provide high-frequency sampling with 4 times the sample resolution.
+The hardware/software solution is designed to act as a sampling front-end to the [ld-decode](https://github.com/happycube/ld-decod) (software decoder of LaserDiscs) project, which replaces the generic TV capture card to provide the entire 4fsc sampled picture frame and any data contained above its active "picture" area.
 
 There are 3 main components that make up the Domesday Duplicator:
 
