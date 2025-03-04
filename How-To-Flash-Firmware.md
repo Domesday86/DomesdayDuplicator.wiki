@@ -3,8 +3,7 @@
 
 This is the firmware flashing guide and basic software user guide.  
 
-This is based around Windows 10, but Linux or MacOS is recommended for capture due to libusb issues on Windows.
-
+This is based around Windows 10.
 
 ## Software To Install
 
@@ -156,7 +155,7 @@ All selected in this up position is 1111 or 2.02 Minimum Gain When dip’s 2-3-4
 
 - Keep RF cable runs as short as possible 15-20cm and ideally 100cm max externally with no harsh bends or kinks in the run inside or from the player.
 
-- Windows control/capture application is portable install directory does not matter.
+- Windows control/capture application is portable, the installation directory does not matter.
 
 - LED’s should be a striping blinking pattern when the DE0 is flashed correctly. 
 
@@ -168,7 +167,7 @@ All selected in this up position is 1111 or 2.02 Minimum Gain When dip’s 2-3-4
 
 Downloads:
 
-| [Windows](https://github.com/TokugawaHeavyIndustries/DomesdayDuplicator-WinBuild/releases/tag/v2.3) | [Linux](https://github.com/simoninns/DomesdayDuplicator/wiki/User-Guide\#installation) | [MacOS](https://github.com/tzaeli/DomesdayDuplicator/releases) |
+| [Windows](https://github.com/simoninns/DomesdayDuplicator/releases/) | [Linux](https://github.com/simoninns/DomesdayDuplicator/wiki/User-Guide\#installation) | [MacOS](https://github.com/simoninns/DomesdayDuplicator/releases/) |
 |---|---|---|
 
 
@@ -179,7 +178,7 @@ Downloads:
 
 40msps `.raw` (singed 16-bit raw)
 
-10msps `.cds` (4:1 decimated not used/supported anymore0
+10msps `.cds` (4:1 decimated not used/supported anymore)
 
 
 ## Proper Readout Measurement
@@ -191,9 +190,7 @@ In order to assemble the boards, you will need to cut two pins on the DdD board 
 
 Simply line up the boards and press carefully in the centre and sides to push the pin headers together.
 
-
-DomesdayDuplicator should now show up in Device Nanager.
-
+DomesdayDuplicator should now show up in Device Manager.
 
 DdD USB Device Driver Install (Windows) - required to re-do on each new system.
 
