@@ -18,7 +18,7 @@
 - [VHS-Decode - VideoTape Decoding](https://github.com/oyvindln/vhs-decode)
 - [HiFi-Decode - HiFi FM Audio Decoding](https://github.com/oyvindln/vhs-decode/wiki/hifi-decode)
 - [CVBS-Decode - Composite Decoding](https://github.com/oyvindln/vhs-decode/wiki/CVBS-Composite-Decode)
-- [MUSE-Decode - HD Analog HDVS/Hi-Vison/MUSE](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
+- [MUSE-Decode - HD Analog HDVS/Hi-Vision/MUSE](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
 - [CD Decoding](https://github.com/happycube/cd-decode)
 
 ## Development
