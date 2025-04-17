@@ -20,6 +20,9 @@ Today we have a PCBway shared project that handles all the technical details all
 
 `Total Cost: 290-330USD` (upto 350USD if DE0 price is high)
 
+> [!TIP]  
+> You can also directly order pre-made Domesday Duplicator boards [here](https://ko-fi.com/s/97b9410ba1) which can be drastically cheeper for USA orders due to the China/US tarrif situation of 2025 
+
 
 ## Step 1
 
