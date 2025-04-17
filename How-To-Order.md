@@ -150,7 +150,7 @@ The DdD is not immune from stray RF and EMI, a shielded case is ideal to prevent
 
 M3 Nuts / Bolts and a screwdriver bit or Allen key are required, along with copper tape for shield lining.
 
-You can find SLT files in [this repository](https://github.com/simoninns/DomesdayDuplicator-Case). 
+You can find SLT files in [this repository](https://github.com/simoninns/DomesdayDuplicator-Case) & your can order pre-made shielded ones [here](https://ko-fi.com/s/62c72c552f).
 
 
 # Conformal Coating
