@@ -11,17 +11,16 @@ Software is built mainly for Linux but MacOS is supported alongside Windows supp
 > - However, VHS, Betamax PAL and other formats require multiple ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
 
 
-# The PCB
+# The DdD PCB
 
+> [!TIP]  
+> You can [directly order built and tested Domesday Duplicator boards here](https://ko-fi.com/s/97b9410ba1) which can be drastically cheeper for USA orders due to the ongoing China/US tarrif situation of 2025.
 
 Today we have a PCBway shared project that handles all the technical details allowing anyone to have the DdD main PCB fabricated populated with parts soldered and shipped to them directly at cost with no markup.
 
 `Cost: 90-125USD` (Relative to inflation & shipping)
 
-`Total Cost: 290-330USD` (upto 350USD if DE0 price is high)
-
-> [!TIP]  
-> You can also directly order pre-made Domesday Duplicator boards [here](https://ko-fi.com/s/97b9410ba1) which can be drastically cheeper for USA orders due to the China/US tarrif situation of 2025 
+`Total Cost: 290-330USD` (upto 350USD+ if DE0 price is high and tarrifs affect fab orders.)
 
 
 ## Step 1
@@ -29,7 +28,7 @@ Today we have a PCBway shared project that handles all the technical details all
 
 Firstly acquire the 2 off-shelf development boards.
 
-Please do look around, local vendors can be cheaper, same applies if your with a educational institution or work for one.
+Please do look around, local vendors can be cheaper, same applies if your with a educational institution or work for one discounts are avalible.
 
 [FX3 - Digikey](https://www.digikey.com/en/products/detail/infineon-technologies/CYUSB3KIT-003/4989179?s=N4IgTCBcDaIMIE0CqBlAQgZgNIEkAqAtAAxEYgC6AvkA)
 
