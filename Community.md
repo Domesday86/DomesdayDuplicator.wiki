@@ -1,9 +1,9 @@
-# FM RF Archival & Decoding Community
+# Wiki Relocated
 
+The wiki has been replaced by a new GitHub Pages site. Please visit the new documentation:
 
-- [Discord Server](https://discord.gg/pVVrrxd)
-- [r/vhsdecode](https://www.reddit.com/r/vhsdecode/)
-- [Libera IRC](https://web.libera.chat/) (Channel name is: #domesday86)
+[Community](https://simoninns.github.io/DomesdayDuplicator-docs/Misc/Community.html)
 
+---
 
-Discord is the preferred communication tool of our developers and long term community members, but there is an IRC channel for those that do not wish to use Discord, there is also a sub-reddit for better external discovery.
+For all documentation, visit: [DomesdayDuplicator Documentation](https://simoninns.github.io/DomesdayDuplicator-docs/)
